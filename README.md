@@ -98,3 +98,4 @@ Sourcetree uses the system Git installation rather than bundling its own, so the
 Sourcetree is developed and distributed by Atlassian. It runs on Windows only for the desktop client; macOS users get a separate build. SSH authentication depends on the key agent configured in Tools > Options, and some corporate networks require proxy settings before remotes will connect.
 
 <!-- m:6c62b97eaf -->
+
