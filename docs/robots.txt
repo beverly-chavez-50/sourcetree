@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://beverly-chavez-50.github.io/sourcetree/sitemap.xml
